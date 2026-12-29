@@ -12,6 +12,7 @@ def hand_model(path, side):
     if list(model.names)[1:] != names:
         raise ValueError("Wrong Wuji joint order")
     xml = path.read_text().replace("package://wuji_hand_description/", f"{path.parents[1]}/")
+    xml = xml.replace("../meshes/", f"{path.parents[1]}/meshes/")
     meshes = pin.buildGeomFromUrdfString(model, xml, pin.GeometryType.COLLISION)
     if meshes.ngeoms != 26:
         raise ValueError("Expected palm, 20 links and 5 tips")
