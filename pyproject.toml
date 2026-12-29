@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wuji-hand-library"
+version = "0.1.0"
+description = "Recorded Wuji hand poses and camera frames for offline use"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+rebuild = ["scipy", "pyarrow", "av", "pillow"]
+
+[tool.setuptools]
+packages = ["hand_pose_library"]
+
+[tool.setuptools.package-data]
+hand_pose_library = ["poses/*.json", "previews/*.jpg", "*.html"]

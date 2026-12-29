@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wuji 手形图册 · 分瓶示教</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f6;color:#1e3039;font:15px/1.55 system-ui,sans-serif}
+header{border-bottom:1px solid #d5dee2;background:white}
+section,main{max-width:1400px;margin:auto;padding:20px 3vw}
+section,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:23px}h2{font-size:21px}p,small,summary{color:#546874}
+a{color:#006a65}button,select{border:1px solid #ced9dd;background:white;color:inherit;border-radius:8px;font:inherit;padding:7px 12px;cursor:pointer}
+button:hover{border-color:#00796c}button[aria-pressed=true]{background:#114d4b;color:white;border-color:#114d4b}
+main{display:grid;grid-template-columns:245px minmax(0,1fr);gap:24px}
+aside{display:flex;flex-direction:column;gap:8px;max-height:calc(100vh - 138px);overflow:auto;padding-right:6px}
+aside button{display:flex;align-items:center;text-align:left;padding:5px;gap:10px;font-size:14px}
+aside img{width:85px;border-radius:4px}aside span{display:block;font-size:12px;opacity:.8}
+article{background:white;border:1px solid #dce3e6;border-radius:14px;padding:20px;min-width:0}
+.views,.angles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+figure{margin:0}figure img{display:block;width:100%;border-radius:8px}figcaption{font-size:13px;color:#4d6370;margin:5px 0}
+table{font:13px/1.65 monospace;font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;text-align:right}
+th,td{padding:5px;border-bottom:1px solid #e4ebee}th:first-child{text-align:left}
+.bad{color:#af400c;background:#fff1de;font-weight:600}.ok{color:#00675c;background:#e6f5ef}
+b{font-size:13px;border-radius:6px;padding:4px 8px}code{overflow-wrap:anywhere;font-size:14px}
+summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+@media(max-width:1050px){.angles{grid-template-columns:1fr}main{grid-template-columns:205px minmax(0,1fr);gap:12px}}
+@media(max-width:760px){main,.views{grid-template-columns:1fr}aside{flex-direction:row}aside button{flex:none}article{padding:12px}td,th{padding:3px}table{font-size:12px}}
+</style>
+<header><section>
+<div><h1>Wuji 手形图册</h1><p>分瓶示教 · 顶视与腕部原视频帧 · 30 Hz</p></div>
+<nav><button id="left">左手</button><button id="right">右手</button>
+<select id="phase" aria-label="动作阶段"><option value="">全部阶段</option><option value="home">初始</option><option value="pregrasp">预抓</option><option value="grasp">握持</option><option value="release">释放</option></select>
+<a id="source">原始角度 JSON</a></nav>
+</section></header>
+<main><aside id="list" aria-label="选择示教帧"></aside><article id="detail"></article></main>
+<script>
+const poses = /*POSES*/;
+const labels = {home:"初始", pregrasp:"预抓", grasp:"握持", release:"释放"};
+const $ = id => document.getElementById(id);
+let side="right";
+function photo(name, cam) {return "previews/"+side+"_"+name+"_"+cam+".jpg"}
+function table(p,field,title){
+  const bad=p.violations[field], n=Object.keys(bad).length;
+  let html='<div><div class="row"><strong>'+title+' · rad</strong><b class="'+(n?'bad':'ok')+'">'+(n?n+' 个关节超限':'限位内')+'</b></div>';
+  html+='<table><tr><th>手指</th><th>J1</th><th>J2</th><th>J3</th><th>J4</th></tr>';
+  for(let f=1;f<=5;f++){
+    html+='<tr><th>'+['','拇指','食指','中指','无名指','小指'][f]+'</th>';
+    for(let j=1;j<=4;j++){
+      const joint='finger'+f+'_joint'+j;
+      html+='<td class="'+(joint in bad?'bad':'')+'">'+p[field][(f-1)*4+j-1].toFixed(4)+'</td>';
+    }
+    html+='</tr>';
+  }
+  return html+'</table></div>';
+}
+function show(name){
+  const p=poses[side][name];
+  for(const btn of $('list').children)btn.setAttribute('aria-pressed',btn.value===name);
+  $('detail').innerHTML='<div class="row"><h2>'+labels[p.phase]+' · '+name+'</h2><code>'+p.dataset+' / EP '+p.episode+' / 帧 '+p.frame+'</code></div>'
+    +'<div class="views">'+[side,'top'].map(cam=>'<figure><a href="'+photo(name,cam)+'" target="_blank"><img alt="'+cam+'" src="'+photo(name,cam)+'"></a><figcaption>'+(cam==='top'?'顶视':'腕部')+' · 视频文件内第 '+p.videos[cam].frame+' 帧（从 0 计）</figcaption></figure>').join('')+'</div>'
+    +'<p>单关节最大指令偏差 '+p.max_error_rad.toFixed(4)+' rad · '+(p.phase==='home'?'起始样本':'同组候选片段')+' '+p.support+' 条</p>'
+    +'<div class="angles">'+table(p,'state','实测角')+table(p,'action','历史指令')+'</div>'
+    +'<p>橙色标记超出当前项目限位的关节。表格显示四位小数，原值保留在 JSON 中。仅供离线参考，未经真机验证。</p>'
+    +'<details><summary>查看完整原值与来源</summary><pre></pre></details>';
+  $('detail').querySelector('pre').textContent=JSON.stringify(p,null,2);
+}
+function refresh(next){
+  side=next;
+  for(const s of ['left','right'])$(s).setAttribute('aria-pressed',s===side);
+  $('source').href='poses/'+side+'.json';
+  $('list').replaceChildren();
+  const mode=$('phase').value;
+  for(const [name,p] of Object.entries(poses[side])){
+    if(mode && p.phase!==mode)continue;
+    const b=document.createElement('button');b.value=name;
+    b.innerHTML='<img alt="" src="'+photo(name,side)+'"><div>'+name+'<span>'+labels[p.phase]+' · 帧 '+p.frame+'</span></div>';
+    b.onclick=()=>show(name);$('list').appendChild(b);
+  }
+  $('list').scrollTo(0,0);
+  show($('list').firstChild.value);
+}
+$('left').onclick=()=>refresh('left');$('right').onclick=()=>refresh('right');
+$('phase').onchange=()=>refresh(side);
+$('phase').value='grasp';refresh(side);
+</script>
+</html>
