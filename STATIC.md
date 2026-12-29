@@ -36,3 +36,16 @@ models="$HOME/sy/wuji-hand-teleop/src/wujihandros2/external"
 PYTHONPATH="$site/tools:$PYTHONPATH" "$site/local/.venv-real/bin/python" -B -m hand_pose_library.build_spacing \
     "$site/local" "$HOME/.local/share/wuji-hand-library" "$models"
 ```
+
+## 静态反馈与示教起点
+
+[逐段对照](hand_pose_library/grasp_templates/transitions.json)使用 16:24 组距腕部主机记录时间最近的一帧实测角。首帧为整段接近起点，预抓为闭合起点。表中差值取 20 个关节中最大的绝对值，均位于拇指 J1。静态读数与示教不连续，不构成过渡轨迹。
+
+| 优先参考 | 距首帧 rad | 距预抓 rad | 手部峰值 rad/s | 臂部峰值 rad/s | 闭合每 10% 最大角差 rad |
+|---|---:|---:|---:|---:|---:|
+| 左 l02_ep22 | 1.139 | 1.193 | 2.567 | 0.243 | 0.153 |
+| 右 r03_ep06 | 0.336 | 0.281 | 2.583 | 0.234 | 0.093 |
+
+峰值取相邻实测关节角差绝对值除以各自源时间差，仅为实录采样估计。机械臂源时间戳重复共 47 次，重复时臂角完全相同，计算速度时排除这些零时长区间。时间倒退或同一时刻角度冲突将拒绝计算。每 10% 只比较两个进度点的实录角度和时间，不能用作单步控制增量或速度上限。
+
+用 `python3 -B -m hand_pose_library.transitions` 从静态复核和六段原始记录重建对照。尚未取得安全过渡、接触保护、双臂路径和现场停止验收证据。

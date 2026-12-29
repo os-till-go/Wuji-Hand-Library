@@ -1,0 +1,1810 @@
+{
+  "hardware_enabled": false,
+  "spacing_sha256": "4b00ba985784b9e42c16ec470a3dec9f56a65d0a3897df449c8ae78dd27a4dad",
+  "clips": {
+    "right": {
+      "right_01": {
+        "snapshot": "20261229-162415",
+        "feedback_ns": 1798532664875462484,
+        "preview_sha256": "5a8e17084c52802ed82132d518a20e01300b35d4462376e5ce44cca418a47f8e",
+        "first_frame": 1625,
+        "to_first": {
+          "joint": "finger1_joint1",
+          "rad": 0.2258401371552219
+        },
+        "hand": {
+          "joint": "finger1_joint4",
+          "peak_rad_s": 3.1625745598883492,
+          "frames": [
+            1853,
+            1854
+          ],
+          "max_step_rad": 0.10441078618168831,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 39.010867
+        },
+        "arm": {
+          "joint": "fr3_joint2",
+          "peak_rad_s": 0.2347676217184637,
+          "frames": [
+            1746,
+            1747
+          ],
+          "max_step_rad": 0.007804393768310547,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 33.784896
+        },
+        "close": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1685,
+              1692
+            ],
+            "elapsed_ms": 233.020431,
+            "joint": "finger2_joint1",
+            "rad": 0.03737178444862366
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1692,
+              1700
+            ],
+            "elapsed_ms": 267.004196,
+            "joint": "finger3_joint1",
+            "rad": 0.044228821992874146
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1700,
+              1709
+            ],
+            "elapsed_ms": 299.02329,
+            "joint": "finger2_joint1",
+            "rad": 0.04901817440986633
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1709,
+              1714
+            ],
+            "elapsed_ms": 165.997014,
+            "joint": "finger2_joint1",
+            "rad": 0.06376147270202637
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1714,
+              1719
+            ],
+            "elapsed_ms": 167.019003,
+            "joint": "finger2_joint1",
+            "rad": 0.06956416368484497
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1719,
+              1723
+            ],
+            "elapsed_ms": 133.996619,
+            "joint": "finger4_joint1",
+            "rad": 0.054344892501831055
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1723,
+              1727
+            ],
+            "elapsed_ms": 134.98111,
+            "joint": "finger1_joint4",
+            "rad": 0.03989792987704277
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1727,
+              1731
+            ],
+            "elapsed_ms": 132.03355,
+            "joint": "finger1_joint4",
+            "rad": 0.12625330314040184
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1731,
+              1735
+            ],
+            "elapsed_ms": 134.007738,
+            "joint": "finger4_joint1",
+            "rad": 0.07283443212509155
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1735,
+              1745
+            ],
+            "elapsed_ms": 333.009102,
+            "joint": "finger2_joint1",
+            "rad": 0.025699496269226074
+          }
+        ],
+        "to_pregrasp": {
+          "joint": "finger1_joint1",
+          "rad": 0.36531238332526583
+        },
+        "release": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1830,
+              1837
+            ],
+            "elapsed_ms": 234.010992,
+            "joint": "finger4_joint1",
+            "rad": 0.09694275259971619
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1837,
+              1840
+            ],
+            "elapsed_ms": 101.007128,
+            "joint": "finger4_joint1",
+            "rad": 0.05302506685256958
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1840,
+              1843
+            ],
+            "elapsed_ms": 101.008995,
+            "joint": "finger2_joint1",
+            "rad": 0.08625948429107666
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1843,
+              1847
+            ],
+            "elapsed_ms": 132.005394,
+            "joint": "finger3_joint1",
+            "rad": 0.09391665458679199
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1847,
+              1851
+            ],
+            "elapsed_ms": 133.007421,
+            "joint": "finger3_joint1",
+            "rad": 0.07590535283088684
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1851,
+              1853
+            ],
+            "elapsed_ms": 66.983738,
+            "joint": "finger3_joint1",
+            "rad": 0.03859001398086548
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1853,
+              1855
+            ],
+            "elapsed_ms": 67.015655,
+            "joint": "finger1_joint4",
+            "rad": 0.15897402353584766
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1855,
+              1858
+            ],
+            "elapsed_ms": 100.002846,
+            "joint": "finger1_joint4",
+            "rad": 0.08316823653876781
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1858,
+              1863
+            ],
+            "elapsed_ms": 167.019049,
+            "joint": "finger3_joint1",
+            "rad": 0.052920520305633545
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1863,
+              1870
+            ],
+            "elapsed_ms": 235.042942,
+            "joint": "finger2_joint1",
+            "rad": 0.060243844985961914
+          }
+        ]
+      },
+      "r03_ep06": {
+        "snapshot": "20261229-162415",
+        "feedback_ns": 1798532664875462484,
+        "preview_sha256": "9ebd4ca22c89b912ccdc272ba5e3eb24a4c160c0946a99d08c59531d756e2c07",
+        "first_frame": 1941,
+        "to_first": {
+          "joint": "finger1_joint1",
+          "rad": 0.3358344294144382
+        },
+        "hand": {
+          "joint": "finger3_joint2",
+          "peak_rad_s": 2.5829859237100394,
+          "frames": [
+            2198,
+            2199
+          ],
+          "max_step_rad": 0.08523029834032059,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 38.017804
+        },
+        "arm": {
+          "joint": "fr3_joint2",
+          "peak_rad_s": 0.23363862668679608,
+          "frames": [
+            2279,
+            2280
+          ],
+          "max_step_rad": 0.007782746106386185,
+          "repeated_stamps": 1,
+          "largest_gap_ms": 66.622027
+        },
+        "close": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1991,
+              1998
+            ],
+            "elapsed_ms": 235.020686,
+            "joint": "finger2_joint2",
+            "rad": 0.047529853880405426
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1998,
+              2003
+            ],
+            "elapsed_ms": 166.004137,
+            "joint": "finger2_joint1",
+            "rad": 0.04744967818260193
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              2003,
+              2008
+            ],
+            "elapsed_ms": 167.003358,
+            "joint": "finger2_joint1",
+            "rad": 0.04204651713371277
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              2008,
+              2011
+            ],
+            "elapsed_ms": 99.020853,
+            "joint": "finger2_joint1",
+            "rad": 0.04419800639152527
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              2011,
+              2014
+            ],
+            "elapsed_ms": 101.998838,
+            "joint": "finger2_joint1",
+            "rad": 0.0930684506893158
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              2014,
+              2018
+            ],
+            "elapsed_ms": 135.004547,
+            "joint": "finger3_joint1",
+            "rad": 0.06944850087165833
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              2018,
+              2023
+            ],
+            "elapsed_ms": 163.018344,
+            "joint": "finger3_joint1",
+            "rad": 0.04059842228889465
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              2023,
+              2028
+            ],
+            "elapsed_ms": 166.012225,
+            "joint": "finger3_joint1",
+            "rad": 0.05451858043670654
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              2028,
+              2036
+            ],
+            "elapsed_ms": 270.012113,
+            "joint": "finger1_joint1",
+            "rad": 0.03406679630279541
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              2036,
+              2046
+            ],
+            "elapsed_ms": 330.015417,
+            "joint": "finger3_joint1",
+            "rad": 0.02648031711578369
+          }
+        ],
+        "to_pregrasp": {
+          "joint": "finger1_joint1",
+          "rad": 0.28135220781104464
+        },
+        "release": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              2192,
+              2198
+            ],
+            "elapsed_ms": 199.006035,
+            "joint": "finger3_joint1",
+            "rad": 0.036527276039123535
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              2198,
+              2201
+            ],
+            "elapsed_ms": 100.010326,
+            "joint": "finger3_joint2",
+            "rad": 0.0741371437907219
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              2201,
+              2204
+            ],
+            "elapsed_ms": 99.003796,
+            "joint": "finger3_joint1",
+            "rad": 0.07336866855621338
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              2204,
+              2205
+            ],
+            "elapsed_ms": 36.000098,
+            "joint": "finger2_joint1",
+            "rad": 0.06986916065216064
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              2205,
+              2206
+            ],
+            "elapsed_ms": 35.003452,
+            "joint": "finger2_joint1",
+            "rad": 0.057946979999542236
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              2206,
+              2209
+            ],
+            "elapsed_ms": 96.002602,
+            "joint": "finger3_joint1",
+            "rad": 0.07367894053459167
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              2209,
+              2211
+            ],
+            "elapsed_ms": 67.007002,
+            "joint": "finger2_joint1",
+            "rad": 0.08082395792007446
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              2211,
+              2214
+            ],
+            "elapsed_ms": 99.004261,
+            "joint": "finger2_joint1",
+            "rad": 0.07687157392501831
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              2214,
+              2220
+            ],
+            "elapsed_ms": 201.006643,
+            "joint": "finger2_joint1",
+            "rad": 0.06664901971817017
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              2220,
+              2227
+            ],
+            "elapsed_ms": 235.028578,
+            "joint": "finger1_joint2",
+            "rad": 0.025560375303030014
+          }
+        ]
+      }
+    },
+    "left": {
+      "l02_ep36": {
+        "snapshot": "20261229-162415",
+        "feedback_ns": 1798532662358827612,
+        "preview_sha256": "a79e96818ebb71cadbc28704a883c40279de0097ecbcccc51f92d4f718d4adb0",
+        "first_frame": 1053,
+        "to_first": {
+          "joint": "finger1_joint1",
+          "rad": 1.0257011765948925
+        },
+        "hand": {
+          "joint": "finger5_joint1",
+          "peak_rad_s": 2.181853990210096,
+          "frames": [
+            1458,
+            1459
+          ],
+          "max_step_rad": 0.07421895116567612,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 40.919586
+        },
+        "arm": {
+          "joint": "fr3_joint2",
+          "peak_rad_s": 0.24092558937655104,
+          "frames": [
+            1446,
+            1447
+          ],
+          "max_step_rad": 0.014162778854370117,
+          "repeated_stamps": 2,
+          "largest_gap_ms": 66.514112
+        },
+        "close": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1103,
+              1114
+            ],
+            "elapsed_ms": 367.131175,
+            "joint": "finger3_joint1",
+            "rad": 0.014524929225444794
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1114,
+              1120
+            ],
+            "elapsed_ms": 200.943353,
+            "joint": "finger3_joint1",
+            "rad": 0.05526873469352722
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1120,
+              1126
+            ],
+            "elapsed_ms": 200.957601,
+            "joint": "finger4_joint1",
+            "rad": 0.044995781034231186
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1126,
+              1130
+            ],
+            "elapsed_ms": 130.992441,
+            "joint": "finger1_joint1",
+            "rad": 0.047949910163879395
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1130,
+              1133
+            ],
+            "elapsed_ms": 101.013737,
+            "joint": "finger4_joint1",
+            "rad": 0.05996429920196533
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1133,
+              1136
+            ],
+            "elapsed_ms": 99.997664,
+            "joint": "finger4_joint1",
+            "rad": 0.06758210062980652
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1136,
+              1139
+            ],
+            "elapsed_ms": 99.008317,
+            "joint": "finger3_joint1",
+            "rad": 0.0728975236415863
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1139,
+              1145
+            ],
+            "elapsed_ms": 201.997985,
+            "joint": "finger2_joint1",
+            "rad": 0.08186069130897522
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1145,
+              1153
+            ],
+            "elapsed_ms": 266.030168,
+            "joint": "finger4_joint1",
+            "rad": 0.0601254403591156
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1153,
+              1163
+            ],
+            "elapsed_ms": 332.033867,
+            "joint": "finger5_joint1",
+            "rad": 0.03264057636260986
+          }
+        ],
+        "to_pregrasp": {
+          "joint": "finger1_joint1",
+          "rad": 1.0828682298175487
+        },
+        "release": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1352,
+              1357
+            ],
+            "elapsed_ms": 166.015312,
+            "joint": "finger1_joint1",
+            "rad": 0.12869858741760254
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1357,
+              1368
+            ],
+            "elapsed_ms": 366.005906,
+            "joint": "finger1_joint1",
+            "rad": 0.09104371070861816
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1368,
+              1380
+            ],
+            "elapsed_ms": 399.008286,
+            "joint": "finger1_joint4",
+            "rad": 0.04385958984494209
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1380,
+              1391
+            ],
+            "elapsed_ms": 367.021422,
+            "joint": "finger4_joint1",
+            "rad": 0.04121318459510803
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1391,
+              1396
+            ],
+            "elapsed_ms": 167.01717,
+            "joint": "finger4_joint1",
+            "rad": 0.08879819512367249
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1396,
+              1401
+            ],
+            "elapsed_ms": 166.994042,
+            "joint": "finger5_joint1",
+            "rad": 0.09979612194001675
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1401,
+              1407
+            ],
+            "elapsed_ms": 202.000712,
+            "joint": "finger5_joint1",
+            "rad": 0.09749379940330982
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1407,
+              1412
+            ],
+            "elapsed_ms": 164.00365,
+            "joint": "finger2_joint1",
+            "rad": 0.0998554527759552
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1412,
+              1415
+            ],
+            "elapsed_ms": 100.015697,
+            "joint": "finger2_joint1",
+            "rad": 0.10113225877285004
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1415,
+              1423
+            ],
+            "elapsed_ms": 267.024899,
+            "joint": "finger5_joint3",
+            "rad": 0.10996882617473602
+          }
+        ]
+      },
+      "l02_ep22": {
+        "snapshot": "20261229-162415",
+        "feedback_ns": 1798532662358827612,
+        "preview_sha256": "bc4a63887ce015010e42d96cced5d21a8d503c876e26b266fc6d3b26d3e619a2",
+        "first_frame": 1118,
+        "to_first": {
+          "joint": "finger1_joint1",
+          "rad": 1.1385311002246532
+        },
+        "hand": {
+          "joint": "finger5_joint3",
+          "peak_rad_s": 2.5669725051578642,
+          "frames": [
+            1378,
+            1379
+          ],
+          "max_step_rad": 0.0830942690372467,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 38.010341
+        },
+        "arm": {
+          "joint": "fr3_joint2",
+          "peak_rad_s": 0.24262637275769547,
+          "frames": [
+            1237,
+            1238
+          ],
+          "max_step_rad": 0.014628887176513672,
+          "repeated_stamps": 43,
+          "largest_gap_ms": 66.961972
+        },
+        "close": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1168,
+              1179
+            ],
+            "elapsed_ms": 368.017002,
+            "joint": "finger1_joint1",
+            "rad": 0.034411072731018066
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1179,
+              1188
+            ],
+            "elapsed_ms": 300.032458,
+            "joint": "finger1_joint1",
+            "rad": 0.059958815574645996
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1188,
+              1194
+            ],
+            "elapsed_ms": 201.007721,
+            "joint": "finger1_joint1",
+            "rad": 0.05089080333709717
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1194,
+              1197
+            ],
+            "elapsed_ms": 100.991856,
+            "joint": "finger5_joint4",
+            "rad": 0.15324082970619202
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1197,
+              1199
+            ],
+            "elapsed_ms": 64.013911,
+            "joint": "finger5_joint4",
+            "rad": 0.11954161524772644
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1199,
+              1201
+            ],
+            "elapsed_ms": 68.965432,
+            "joint": "finger5_joint4",
+            "rad": 0.09512466192245483
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1201,
+              1205
+            ],
+            "elapsed_ms": 132.043495,
+            "joint": "finger5_joint3",
+            "rad": 0.06390625238418579
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1205,
+              1209
+            ],
+            "elapsed_ms": 132.006138,
+            "joint": "finger5_joint3",
+            "rad": 0.1323838233947754
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1209,
+              1213
+            ],
+            "elapsed_ms": 133.967508,
+            "joint": "finger4_joint4",
+            "rad": 0.06423637270927429
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1213,
+              1222
+            ],
+            "elapsed_ms": 300.060641,
+            "joint": "finger5_joint3",
+            "rad": 0.05304694175720215
+          }
+        ],
+        "to_pregrasp": {
+          "joint": "finger1_joint1",
+          "rad": 1.1933580750934276
+        },
+        "release": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1437,
+              1446
+            ],
+            "elapsed_ms": 300.018017,
+            "joint": "finger2_joint4",
+            "rad": 0.11959262192249298
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1446,
+              1452
+            ],
+            "elapsed_ms": 200.012872,
+            "joint": "finger3_joint1",
+            "rad": 0.11201250553131104
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1452,
+              1467
+            ],
+            "elapsed_ms": 500.025015,
+            "joint": "finger4_joint1",
+            "rad": 0.07765164971351624
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1467,
+              1485
+            ],
+            "elapsed_ms": 601.036962,
+            "joint": "finger3_joint1",
+            "rad": 0.047498852014541626
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1485,
+              1499
+            ],
+            "elapsed_ms": 466.021732,
+            "joint": "finger3_joint1",
+            "rad": 0.09261122345924377
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1499,
+              1514
+            ],
+            "elapsed_ms": 501.032378,
+            "joint": "finger4_joint1",
+            "rad": 0.06620082259178162
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1514,
+              1536
+            ],
+            "elapsed_ms": 732.042343,
+            "joint": "finger1_joint1",
+            "rad": 0.03175938129425049
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1536,
+              1558
+            ],
+            "elapsed_ms": 734.032934,
+            "joint": "finger5_joint1",
+            "rad": 0.02978372573852539
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1558,
+              1578
+            ],
+            "elapsed_ms": 664.990613,
+            "joint": "finger5_joint1",
+            "rad": 0.06673163920640945
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1578,
+              1595
+            ],
+            "elapsed_ms": 570.087742,
+            "joint": "finger4_joint1",
+            "rad": 0.04819197952747345
+          }
+        ]
+      },
+      "l02_ep21": {
+        "snapshot": "20261229-162415",
+        "feedback_ns": 1798532662358827612,
+        "preview_sha256": "bd8db0b1f315bee8195f572b7625f25eeccafe25b2c6267cec25c55bc931afde",
+        "first_frame": 1202,
+        "to_first": {
+          "joint": "finger1_joint1",
+          "rad": 1.104845296811262
+        },
+        "hand": {
+          "joint": "finger5_joint3",
+          "peak_rad_s": 2.9993891398789017,
+          "frames": [
+            1552,
+            1553
+          ],
+          "max_step_rad": 0.11399424076080322,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 39.999828
+        },
+        "arm": {
+          "joint": "fr3_joint2",
+          "peak_rad_s": 0.23106246992506968,
+          "frames": [
+            1388,
+            1389
+          ],
+          "max_step_rad": 0.0076797232031822205,
+          "repeated_stamps": 1,
+          "largest_gap_ms": 66.821873
+        },
+        "close": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1230,
+              1239
+            ],
+            "elapsed_ms": 301.025763,
+            "joint": "finger1_joint1",
+            "rad": 0.058884382247924805
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1239,
+              1248
+            ],
+            "elapsed_ms": 300.019176,
+            "joint": "finger1_joint3",
+            "rad": 0.07093936204910278
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1248,
+              1259
+            ],
+            "elapsed_ms": 368.014795,
+            "joint": "finger1_joint3",
+            "rad": 0.05779103934764862
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1259,
+              1264
+            ],
+            "elapsed_ms": 166.011528,
+            "joint": "finger4_joint4",
+            "rad": 0.07685062289237976
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1264,
+              1269
+            ],
+            "elapsed_ms": 166.003497,
+            "joint": "finger4_joint4",
+            "rad": 0.13746041059494019
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1269,
+              1273
+            ],
+            "elapsed_ms": 132.007478,
+            "joint": "finger4_joint4",
+            "rad": 0.12243124842643738
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1273,
+              1277
+            ],
+            "elapsed_ms": 134.012025,
+            "joint": "finger5_joint4",
+            "rad": 0.14334341883659363
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1277,
+              1282
+            ],
+            "elapsed_ms": 166.015924,
+            "joint": "finger5_joint4",
+            "rad": 0.09430354833602905
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1282,
+              1288
+            ],
+            "elapsed_ms": 199.970157,
+            "joint": "finger2_joint4",
+            "rad": 0.10673954337835312
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1288,
+              1300
+            ],
+            "elapsed_ms": 400.057046,
+            "joint": "finger2_joint4",
+            "rad": 0.05837269127368927
+          }
+        ],
+        "to_pregrasp": {
+          "joint": "finger1_joint1",
+          "rad": 1.1285883302203807
+        },
+        "release": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1551,
+              1555
+            ],
+            "elapsed_ms": 135.014014,
+            "joint": "finger5_joint3",
+            "rad": 0.32137826085090637
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1555,
+              1559
+            ],
+            "elapsed_ms": 129.997766,
+            "joint": "finger4_joint4",
+            "rad": 0.24062827229499817
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1559,
+              1565
+            ],
+            "elapsed_ms": 201.015561,
+            "joint": "finger1_joint3",
+            "rad": 0.17723262310028076
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1565,
+              1576
+            ],
+            "elapsed_ms": 370.024974,
+            "joint": "finger1_joint3",
+            "rad": 0.1761525571346283
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1576,
+              1600
+            ],
+            "elapsed_ms": 799.042343,
+            "joint": "finger2_joint2",
+            "rad": 0.09179895371198654
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1600,
+              1621
+            ],
+            "elapsed_ms": 698.042036,
+            "joint": "finger2_joint2",
+            "rad": 0.057757019996643066
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1621,
+              1632
+            ],
+            "elapsed_ms": 367.00807,
+            "joint": "finger2_joint4",
+            "rad": 0.20008793484885246
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1632,
+              1646
+            ],
+            "elapsed_ms": 467.023642,
+            "joint": "finger3_joint1",
+            "rad": 0.13755980134010315
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1646,
+              1656
+            ],
+            "elapsed_ms": 335.020641,
+            "joint": "finger1_joint1",
+            "rad": 0.22106122970581055
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1656,
+              1677
+            ],
+            "elapsed_ms": 697.049493,
+            "joint": "finger5_joint1",
+            "rad": 0.0861564613878727
+          }
+        ]
+      },
+      "l05_ep06": {
+        "snapshot": "20261229-162415",
+        "feedback_ns": 1798532662358827612,
+        "preview_sha256": "dcf117622923492d91549f6cc3c4650c323b674c4224bee50dbc31ea76d38dbd",
+        "first_frame": 829,
+        "to_first": {
+          "joint": "finger1_joint1",
+          "rad": 0.9764012212268504
+        },
+        "hand": {
+          "joint": "finger4_joint4",
+          "peak_rad_s": 3.2213617951903766,
+          "frames": [
+            920,
+            921
+          ],
+          "max_step_rad": 0.11277848482131958,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 39.032993
+        },
+        "arm": {
+          "joint": "fr3_joint4",
+          "peak_rad_s": 0.24045999077460797,
+          "frames": [
+            967,
+            968
+          ],
+          "max_step_rad": 0.008057713508605957,
+          "repeated_stamps": 0,
+          "largest_gap_ms": 33.986317
+        },
+        "close": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              879,
+              890
+            ],
+            "elapsed_ms": 366.02741,
+            "joint": "finger3_joint1",
+            "rad": 0.07596343755722046
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              890,
+              897
+            ],
+            "elapsed_ms": 232.995781,
+            "joint": "finger2_joint1",
+            "rad": 0.09460356831550598
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              897,
+              903
+            ],
+            "elapsed_ms": 201.02463,
+            "joint": "finger2_joint1",
+            "rad": 0.07930883765220642
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              903,
+              909
+            ],
+            "elapsed_ms": 200.008038,
+            "joint": "finger2_joint1",
+            "rad": 0.07744377851486206
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              909,
+              912
+            ],
+            "elapsed_ms": 99.002154,
+            "joint": "finger2_joint4",
+            "rad": 0.16795295476913452
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              912,
+              914
+            ],
+            "elapsed_ms": 65.039994,
+            "joint": "finger2_joint4",
+            "rad": 0.15142589807510376
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              914,
+              917
+            ],
+            "elapsed_ms": 99.959121,
+            "joint": "finger3_joint4",
+            "rad": 0.11237764358520508
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              917,
+              920
+            ],
+            "elapsed_ms": 101.016261,
+            "joint": "finger4_joint4",
+            "rad": 0.15546655654907227
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              920,
+              922
+            ],
+            "elapsed_ms": 64.996162,
+            "joint": "finger4_joint4",
+            "rad": 0.161737322807312
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              922,
+              930
+            ],
+            "elapsed_ms": 269.032843,
+            "joint": "finger4_joint4",
+            "rad": 0.10969442129135132
+          }
+        ],
+        "to_pregrasp": {
+          "joint": "finger1_joint1",
+          "rad": 1.0539115781299266
+        },
+        "release": [
+          {
+            "percent": [
+              0,
+              10
+            ],
+            "frames": [
+              1143,
+              1148
+            ],
+            "elapsed_ms": 167.018133,
+            "joint": "finger4_joint4",
+            "rad": 0.11414116621017456
+          },
+          {
+            "percent": [
+              10,
+              20
+            ],
+            "frames": [
+              1148,
+              1152
+            ],
+            "elapsed_ms": 133.998087,
+            "joint": "finger4_joint4",
+            "rad": 0.10093247890472412
+          },
+          {
+            "percent": [
+              20,
+              30
+            ],
+            "frames": [
+              1152,
+              1156
+            ],
+            "elapsed_ms": 133.014545,
+            "joint": "finger4_joint4",
+            "rad": 0.15515181422233582
+          },
+          {
+            "percent": [
+              30,
+              40
+            ],
+            "frames": [
+              1156,
+              1159
+            ],
+            "elapsed_ms": 101.991322,
+            "joint": "finger2_joint4",
+            "rad": 0.14622098207473755
+          },
+          {
+            "percent": [
+              40,
+              50
+            ],
+            "frames": [
+              1159,
+              1161
+            ],
+            "elapsed_ms": 64.005158,
+            "joint": "finger2_joint4",
+            "rad": 0.1139407604932785
+          },
+          {
+            "percent": [
+              50,
+              60
+            ],
+            "frames": [
+              1161,
+              1164
+            ],
+            "elapsed_ms": 101.00923,
+            "joint": "finger4_joint1",
+            "rad": 0.07656130194664001
+          },
+          {
+            "percent": [
+              60,
+              70
+            ],
+            "frames": [
+              1164,
+              1172
+            ],
+            "elapsed_ms": 267.002136,
+            "joint": "finger2_joint1",
+            "rad": 0.09623992443084717
+          },
+          {
+            "percent": [
+              70,
+              80
+            ],
+            "frames": [
+              1172,
+              1180
+            ],
+            "elapsed_ms": 266.024318,
+            "joint": "finger2_joint1",
+            "rad": 0.10897365212440491
+          },
+          {
+            "percent": [
+              80,
+              90
+            ],
+            "frames": [
+              1180,
+              1193
+            ],
+            "elapsed_ms": 433.014656,
+            "joint": "finger2_joint1",
+            "rad": 0.10204318165779114
+          },
+          {
+            "percent": [
+              90,
+              100
+            ],
+            "frames": [
+              1193,
+              1210
+            ],
+            "elapsed_ms": 568.043057,
+            "joint": "finger4_joint1",
+            "rad": 0.056908875703811646
+          }
+        ]
+      }
+    }
+  }
+}
