@@ -88,6 +88,7 @@
   "timestamp": "episode seconds",
   "sample_time_ns": "ROS clock",
   "action": "absolute joint target",
+  "arm_action": "same-side absolute joint target in rad",
   "eef": "same-side fr3_link0 <- fr3_link8",
   "translation": "m",
   "quaternion": "xyzw",

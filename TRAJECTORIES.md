@@ -1,6 +1,6 @@
 # 连续抓取示教与离线校验
 
-六段录像共 2,530 个采样点。阶段边界来自实测关节、顶视和腕部画面复核。手部 20 维实测角、20 维历史绝对指令、同侧 7 维臂角均逐帧与 Parquet 核对。法兰位姿由实测臂角计算。保留调整动作与等待时间，未合成中间手形。
+六段录像共 2,530 个采样点。阶段边界来自实测关节、顶视和腕部画面复核。手部 20 维实测角、20 维历史绝对指令、同侧 7 维臂角和 7 维历史绝对关节目标均逐帧与 Parquet 核对。法兰位姿由实测臂角计算。保留调整动作与等待时间，未合成中间手形。
 
 ## 查询
 
@@ -20,7 +20,7 @@ release = library.sample("right", "right_01", "release", 0.50)
 | 闭合原帧 | 1685 | 1704 | 1719 | 1729 | 1745 |
 | 释放原帧 | 1830 | 1842 | 1851 | 1856 | 1870 |
 
-第 1787 帧是稳定握持参考。两段分别按实测 20 维向量相邻帧的欧氏距离累计归一化。相同进度合并查询，100% 取最后一帧，近零运动量拒绝建表。进度仅供定位，不代表抓力、接触或成功率。原始时间基准独立保留。
+第 1787 帧是稳定握持参考。两段分别按实测 20 维向量相邻帧的欧氏距离累计归一化。相同进度合并查询，100% 取最后一帧，近零运动量拒绝建表。进度仅供定位，不代表抓力、接触或成功率。原始时间基准独立保留。查询返回的 `action` 和 `arm_action` 分别来自手部、同侧机械臂的历史目标话题，不能据此确认设备实际收到或到达目标。
 
 ## 来源与覆盖
 
@@ -49,7 +49,7 @@ release = library.sample("right", "right_01", "release", 0.50)
 
 数据目录为 `hand_pose_library/grasp_templates`。每条记录含完整 `recording.npz`、独立的 `close_trajectory.npz` 与 `release_trajectory.npz`、三个实测关键帧 NPY、`metadata.json`、浏览器索引 `preview.json`、阶段图和配对视频 `evidence.mp4`。视频按原文件显示帧序号解码后缩放并排编码，按记录行同步，无插帧。浏览器索引中的角度为显示精度，完整值在 NPZ。
 
-- `hand_state`、`hand_action` 顺序为 finger1_joint1 至 finger5_joint4，`arm_state` 依次为同侧 fr3_joint1 至 7，单位 rad。
+- `hand_state`、`hand_action` 顺序为 finger1_joint1 至 finger5_joint4，`arm_state` 与 `arm_action` 依次为同侧 fr3_joint1 至 7，单位 rad。
 - `frame_index` 为 EP 帧号，`timestamp` 为 EP 时间秒，`sample_time_ns` 与 `action_sample_time_ns` 为采集时钟。两组源时间戳各按臂、手排序。`camera_frame_id` 按顶视、腕部排序。部分原始相机编号重复或跳变，臂与手源时间差最大约 33.36 ms。对应同一记录行不表示硬件同步曝光。
 - `eef_position` 和 `eef_quaternion` 表示同侧 fr3_link0 基座下 fr3_link8 法兰位姿，单位 m，四元数 xyzw。尚未引入法兰至掌心或物体变换。
 - `metadata.json` 保留阶段边界、角度计算窗口、视频偏移、模型摘要、源时间差、相机重复和跳号计数。沿起止向量投影的最大回撤占净运动比例见 `max_projected_backtrack`。本批各段小于 1.1%。

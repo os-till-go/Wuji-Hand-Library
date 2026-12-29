@@ -27,6 +27,8 @@ class Recordings(unittest.TestCase):
                 self.assertEqual(raw["hand_state"].shape, (n, 20))
                 self.assertEqual(raw["hand_action"].shape, (n, 20))
                 self.assertEqual(raw["arm_state"].shape, (n, 7))
+                self.assertEqual(raw["arm_action"].shape, (n, 7))
+                self.assertTrue(np.isfinite(raw["arm_action"]).all())
                 np.testing.assert_array_equal(raw["frame_index"], np.arange(marks["start"], marks["end"]+1))
                 np.testing.assert_allclose(np.linalg.norm(raw["eef_quaternion"], axis=1), 1)
                 self.assertTrue(np.all(np.diff(raw["sample_time_ns"]) > 0))
@@ -108,6 +110,7 @@ class Recordings(unittest.TestCase):
                 for key, source, names in [
                     ("hand_state", "observation.state", ["hand_"+j for j in JOINTS]),
                     ("hand_action", "action", ["hand_cmd_"+j for j in JOINTS]),
+                    ("arm_action", "action", [f"fr3_joint{i}" for i in range(1, 8)]),
                     ("arm_state", "observation.state", [f"fr3_joint{i}" for i in range(1, 8)])]:
                     idx = [info["features"][source]["names"].index(side+"_"+k) for k in names]
                     np.testing.assert_array_equal(raw[key], np.stack(data[source].to_numpy())[frames][:, idx])

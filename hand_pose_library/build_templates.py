@@ -41,7 +41,12 @@ OPEN = {"left": ("l05_ep06", 839), "right": ("r03_ep06", 1970)}
 
 def times(root, ep, side, frames):
     info = json.loads((root / "meta/info.json").read_text())["features"]
-    keys = ["timestamp", "frame_index", "observation.sample_time_ns",
+    record = json.loads((root / "meta/wuji_vr_recording.json").read_text())
+    if (record["action_semantics"]["arm_action"] != "absolute_joint_target"
+            or record["units"]["arm_joint_position"] != "rad"
+            or side+".arm_target" not in record["action_sources"]):
+        raise ValueError("Unknown arm action semantics")
+    keys = ["action", "timestamp", "frame_index", "observation.sample_time_ns",
             "observation.action_sample_time_ns", "observation.camera_frame_id",
             "observation.source_stamp_ns", "observation.action_source_stamp_ns"]
     table = pq.read_table(sorted((root / "data").glob("*/*.parquet")), columns=keys,
@@ -61,7 +66,8 @@ def times(root, ep, side, frames):
     if (not np.allclose(np.diff(t), 1/FPS, atol=2e-5) or np.any(np.diff(ns) <= 0)
             or np.any(np.diff(action_ns) <= 0)):
         raise ValueError("Time discontinuity")
-    return dict(timestamp=t, sample_time_ns=ns, action_sample_time_ns=action_ns,
+    arm_action = select("action", [f"{side}_fr3_joint{i}" for i in range(1, 8)])
+    return dict(arm_action=arm_action, timestamp=t, sample_time_ns=ns, action_sample_time_ns=action_ns,
                 state_stamp_ns=select("observation.source_stamp_ns",
                                       [side+".arm_state", side+".hand_state"]),
                 action_stamp_ns=select("observation.action_source_stamp_ns",
@@ -244,6 +250,7 @@ def build(args):
     write_json(args.out/"manifest.json", dict(schema=1, fps=FPS, joints=JOINTS, poses=poses,
                arm_joints=[f"fr3_joint{i}" for i in range(1, 8)], angles="rad",
                timestamp="episode seconds", sample_time_ns="ROS clock", action="absolute joint target",
+               arm_action="same-side absolute joint target in rad",
                eef="same-side fr3_link0 <- fr3_link8", translation="m", quaternion="xyzw",
                templates=entries))
 

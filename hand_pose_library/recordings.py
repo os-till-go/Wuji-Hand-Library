@@ -63,6 +63,8 @@ class GraspLibrary:
             return dict(side=side, template=name, phase=phase, requested=float(fraction),
                         progress=float(p[i]), frame=int(data["frame_index"][i]),
                         timestamp=float(data["timestamp"][i]), state=q[i].tolist(),
+                        action=data["hand_action"][i].tolist(), arm_state=data["arm_state"][i].tolist(),
+                        arm_action=data["arm_action"][i].tolist() if "arm_action" in data else None,
                         violations=violations(side, q[i]), collisions=str(data["collision_pairs"][i]),
                         hardware_enabled=False)
 
