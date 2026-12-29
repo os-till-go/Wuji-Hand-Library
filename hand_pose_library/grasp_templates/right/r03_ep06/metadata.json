@@ -1,0 +1,89 @@
+{
+  "id": "r03_ep06",
+  "side": "right",
+  "category": "water_bottle_side",
+  "object": "绿标透明瓶",
+  "original": null,
+  "dataset": 3,
+  "episode": 6,
+  "frames": 344,
+  "flags": {
+    "state": 0,
+    "action": 0,
+    "collision": 0
+  },
+  "offline_checks": "pass",
+  "review_reasons": [],
+  "simulation_verified": false,
+  "hardware_verified": false,
+  "hardware_enabled": false,
+  "timing": {
+    "max_state_skew_ms": 31.748225,
+    "camera_order": [
+      "top",
+      "wrist"
+    ],
+    "camera_repeats": [
+      19,
+      0
+    ],
+    "camera_skips": [
+      18,
+      0
+    ],
+    "camera_reversals": [
+      0,
+      0
+    ]
+  },
+  "max_projected_backtrack": {
+    "close": 0.0022940463453482345,
+    "release": 0.0
+  },
+  "landmarks": {
+    "start": 1941,
+    "pregrasp": 1991,
+    "closed": 2046,
+    "grasp": 2099,
+    "release_start": 2192,
+    "release": 2227,
+    "end": 2284
+  },
+  "video": {
+    "top": {
+      "path": "videos/observation.images.top/chunk-000/file-002.mp4",
+      "offset": 7416
+    },
+    "right": {
+      "path": "videos/observation.images.right/chunk-000/file-002.mp4",
+      "offset": 7416
+    }
+  },
+  "model": {
+    "pinocchio": "3.9.0",
+    "mesh_pairs": 295,
+    "fr3_sha256": "557f81469565bee42bab00f0e3720aa5e5e243869f3a45d6fe883f40b71e289a",
+    "hand_sha256": "0e0cd76b7808b46467498e0285516874b4c26a3e2378013c97a72fc5b2a37162"
+  },
+  "direction_frames": [
+    1941,
+    2001
+  ],
+  "approach_delta_m": [
+    -0.0029718870280704413,
+    0.02554960752094973,
+    -0.028186579611715834
+  ],
+  "angle_from_down_deg": 42.38224284488998,
+  "flange_z_at_pregrasp": [
+    0.11767315973775676,
+    0.4517232323893879,
+    -0.8843636971274971
+  ],
+  "height_change_to_hold_m": 0.15255467373893333,
+  "max_sample_gap_ms": 40.979918,
+  "max_joint_step_rad": 0.08523029834032059,
+  "review": "瓶身握持，顶视可见随手抬升、移到支撑面，腕部可见松开后撤手",
+  "palm_transform": null,
+  "bottle_diameter_m": null
+}

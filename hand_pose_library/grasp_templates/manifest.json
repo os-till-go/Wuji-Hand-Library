@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "fps": 30,
+  "joints": [
+    "finger1_joint1",
+    "finger1_joint2",
+    "finger1_joint3",
+    "finger1_joint4",
+    "finger2_joint1",
+    "finger2_joint2",
+    "finger2_joint3",
+    "finger2_joint4",
+    "finger3_joint1",
+    "finger3_joint2",
+    "finger3_joint3",
+    "finger3_joint4",
+    "finger4_joint1",
+    "finger4_joint2",
+    "finger4_joint3",
+    "finger4_joint4",
+    "finger5_joint1",
+    "finger5_joint2",
+    "finger5_joint3",
+    "finger5_joint4"
+  ],
+  "poses": {
+    "left": {
+      "home": {
+        "dataset": "classify_liquid_bottle_4",
+        "episode": 0,
+        "frame": 0,
+        "violations": {
+          "state": {
+            "finger2_joint2": 0.05223579444885251,
+            "finger3_joint2": 0.03814600205421448
+          },
+          "action": {
+            "finger2_joint2": 0.07789991536140439,
+            "finger3_joint2": 0.03947211599349976
+          }
+        }
+      },
+      "open": {
+        "template": "l05_ep06",
+        "frame": 839,
+        "violations": {},
+        "span_m": [
+          0.1033366174742506,
+          0.1180791382979335
+        ],
+        "range_11_frames_rad": 0.0162346214056015,
+        "verified_for_hardware": false
+      }
+    },
+    "right": {
+      "home": {
+        "dataset": "classify_liquid_bottle_4",
+        "episode": 9,
+        "frame": 0,
+        "violations": {
+          "state": {},
+          "action": {}
+        }
+      },
+      "open": {
+        "template": "r03_ep06",
+        "frame": 1970,
+        "violations": {},
+        "span_m": [
+          0.1115362779496243,
+          0.11175689034585863
+        ],
+        "range_11_frames_rad": 0.026783913373947144,
+        "verified_for_hardware": false
+      }
+    }
+  },
+  "arm_joints": [
+    "fr3_joint1",
+    "fr3_joint2",
+    "fr3_joint3",
+    "fr3_joint4",
+    "fr3_joint5",
+    "fr3_joint6",
+    "fr3_joint7"
+  ],
+  "angles": "rad",
+  "timestamp": "episode seconds",
+  "sample_time_ns": "ROS clock",
+  "action": "absolute joint target",
+  "eef": "same-side fr3_link0 <- fr3_link8",
+  "translation": "m",
+  "quaternion": "xyzw",
+  "templates": [
+    {
+      "id": "right_01",
+      "side": "right",
+      "category": "water_bottle_side",
+      "object": "绿标透明瓶",
+      "original": "01",
+      "dataset": 7,
+      "episode": 11,
+      "frames": 276,
+      "flags": {
+        "state": 0,
+        "action": 0,
+        "collision": 204
+      },
+      "offline_checks": "review",
+      "review_reasons": [
+        "collision"
+      ],
+      "simulation_verified": false,
+      "hardware_verified": false,
+      "hardware_enabled": false
+    },
+    {
+      "id": "r03_ep06",
+      "side": "right",
+      "category": "water_bottle_side",
+      "object": "绿标透明瓶",
+      "original": null,
+      "dataset": 3,
+      "episode": 6,
+      "frames": 344,
+      "flags": {
+        "state": 0,
+        "action": 0,
+        "collision": 0
+      },
+      "offline_checks": "pass",
+      "review_reasons": [],
+      "simulation_verified": false,
+      "hardware_verified": false,
+      "hardware_enabled": false
+    },
+    {
+      "id": "l02_ep36",
+      "side": "left",
+      "category": "thin_bottle_diagonal",
+      "object": "细高蓝瓶",
+      "original": null,
+      "dataset": 2,
+      "episode": 36,
+      "frames": 416,
+      "flags": {
+        "state": 416,
+        "action": 416,
+        "collision": 2
+      },
+      "offline_checks": "review",
+      "review_reasons": [
+        "state",
+        "action",
+        "collision"
+      ],
+      "simulation_verified": false,
+      "hardware_verified": false,
+      "hardware_enabled": false
+    },
+    {
+      "id": "l02_ep22",
+      "side": "left",
+      "category": "thin_bottle_top",
+      "object": "细高蓝瓶",
+      "original": null,
+      "dataset": 2,
+      "episode": 22,
+      "frames": 518,
+      "flags": {
+        "state": 0,
+        "action": 0,
+        "collision": 0
+      },
+      "offline_checks": "pass",
+      "review_reasons": [],
+      "simulation_verified": false,
+      "hardware_verified": false,
+      "hardware_enabled": false
+    },
+    {
+      "id": "l02_ep21",
+      "side": "left",
+      "category": "unknown",
+      "object": "细高蓝瓶",
+      "original": null,
+      "dataset": 2,
+      "episode": 21,
+      "frames": 544,
+      "flags": {
+        "state": 0,
+        "action": 0,
+        "collision": 2
+      },
+      "offline_checks": "review",
+      "review_reasons": [
+        "collision",
+        "direction"
+      ],
+      "simulation_verified": false,
+      "hardware_verified": false,
+      "hardware_enabled": false
+    },
+    {
+      "id": "l05_ep06",
+      "side": "left",
+      "category": "thin_bottle_top",
+      "object": "细高蓝瓶",
+      "original": null,
+      "dataset": 5,
+      "episode": 6,
+      "frames": 432,
+      "flags": {
+        "state": 29,
+        "action": 32,
+        "collision": 0
+      },
+      "offline_checks": "review",
+      "review_reasons": [
+        "state",
+        "action"
+      ],
+      "simulation_verified": false,
+      "hardware_verified": false,
+      "hardware_enabled": false
+    }
+  ]
+}

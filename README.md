@@ -1,5 +1,11 @@
 # Wuji 实测手形库
 
+[连续抓取示教与校验结果](TRAJECTORIES.md) · [六段记录清单](hand_pose_library/grasp_templates/manifest.json) · [逐帧报告](hand_pose_library/grasp_templates/validation.csv)
+
+连续示教数据包含左右手共 2,530 帧的真实轨迹、同侧臂状态、法兰位姿与配对视频。可按动作进度查回原始帧。所有模板均禁用真机下发。
+
+## 原始关键帧图册
+
 用浏览器直接打开 [index.html](hand_pose_library/index.html) 查看实拍图册。默认显示右手握持，可切换手侧和动作阶段，点击图片放大。离线查看只需要 `index.html`、`previews/` 和 `poses/`。
 
 从 16 组 `classify_liquid_bottle_1` 至 `classify_liquid_bottle_16` 中筛选了 35 个真实示教帧。源数据共 289 条示教、569,558 帧，采样率 30 Hz。每条记录保留同一帧的 20 维实测角和 20 维历史指令，附腕部和顶视实拍截图。没有插值、镜像、裁剪关节角或用聚类中心代替原帧。

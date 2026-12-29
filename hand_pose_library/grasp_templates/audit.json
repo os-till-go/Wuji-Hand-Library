@@ -1,0 +1,30 @@
+{
+  "left": {
+    "frames": 569558,
+    "cycles": 534,
+    "library_state": 466850,
+    "library_action": 478816,
+    "retarget_state": 113287,
+    "retarget_action": 0,
+    "library_state_pass": 4,
+    "library_action_pass": 3,
+    "library_both_pass": 3,
+    "retarget_state_pass": 146,
+    "retarget_action_pass": 534,
+    "retarget_both_pass": 146
+  },
+  "right": {
+    "frames": 569558,
+    "cycles": 249,
+    "library_state": 238,
+    "library_action": 0,
+    "retarget_state": 4155,
+    "retarget_action": 0,
+    "library_state_pass": 230,
+    "library_action_pass": 249,
+    "library_both_pass": 230,
+    "retarget_state_pass": 177,
+    "retarget_action_pass": 249,
+    "retarget_both_pass": 177
+  }
+}

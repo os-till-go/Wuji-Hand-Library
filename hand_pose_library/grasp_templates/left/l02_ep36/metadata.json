@@ -1,0 +1,93 @@
+{
+  "id": "l02_ep36",
+  "side": "left",
+  "category": "thin_bottle_diagonal",
+  "object": "细高蓝瓶",
+  "original": null,
+  "dataset": 2,
+  "episode": 36,
+  "frames": 416,
+  "flags": {
+    "state": 416,
+    "action": 416,
+    "collision": 2
+  },
+  "offline_checks": "review",
+  "review_reasons": [
+    "state",
+    "action",
+    "collision"
+  ],
+  "simulation_verified": false,
+  "hardware_verified": false,
+  "hardware_enabled": false,
+  "timing": {
+    "max_state_skew_ms": 32.317985,
+    "camera_order": [
+      "top",
+      "wrist"
+    ],
+    "camera_repeats": [
+      0,
+      1
+    ],
+    "camera_skips": [
+      0,
+      1
+    ],
+    "camera_reversals": [
+      0,
+      0
+    ]
+  },
+  "max_projected_backtrack": {
+    "close": 0.004080668252160967,
+    "release": 0.004152973055775444
+  },
+  "landmarks": {
+    "start": 1053,
+    "pregrasp": 1103,
+    "closed": 1163,
+    "grasp": 1242,
+    "release_start": 1352,
+    "release": 1423,
+    "end": 1468
+  },
+  "video": {
+    "top": {
+      "path": "videos/observation.images.top/chunk-000/file-004.mp4",
+      "offset": 34889
+    },
+    "left": {
+      "path": "videos/observation.images.left/chunk-000/file-004.mp4",
+      "offset": 34889
+    }
+  },
+  "model": {
+    "pinocchio": "3.9.0",
+    "mesh_pairs": 295,
+    "fr3_sha256": "557f81469565bee42bab00f0e3720aa5e5e243869f3a45d6fe883f40b71e289a",
+    "hand_sha256": "61ef03636645c4d25a1e381b27c402598cd3878e1e79155877aa6cd732046ced"
+  },
+  "direction_frames": [
+    1053,
+    1113
+  ],
+  "approach_delta_m": [
+    0.031616830140721586,
+    -0.01251858576129461,
+    -0.039180586150181274
+  ],
+  "angle_from_down_deg": 40.954840714061326,
+  "flange_z_at_pregrasp": [
+    0.4918187533755551,
+    -0.5481897300234794,
+    -0.6764631059598891
+  ],
+  "height_change_to_hold_m": 0.10547188429637872,
+  "max_sample_gap_ms": 40.471864,
+  "max_joint_step_rad": 0.07421895116567612,
+  "review": "瓶身握持，顶视可见随手抬升、移到支撑面，腕部可见松开后撤手",
+  "palm_transform": null,
+  "bottle_diameter_m": null
+}

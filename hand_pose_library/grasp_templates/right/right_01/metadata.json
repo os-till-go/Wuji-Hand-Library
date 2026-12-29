@@ -1,0 +1,91 @@
+{
+  "id": "right_01",
+  "side": "right",
+  "category": "water_bottle_side",
+  "object": "绿标透明瓶",
+  "original": "01",
+  "dataset": 7,
+  "episode": 11,
+  "frames": 276,
+  "flags": {
+    "state": 0,
+    "action": 0,
+    "collision": 204
+  },
+  "offline_checks": "review",
+  "review_reasons": [
+    "collision"
+  ],
+  "simulation_verified": false,
+  "hardware_verified": false,
+  "hardware_enabled": false,
+  "timing": {
+    "max_state_skew_ms": 10.067351,
+    "camera_order": [
+      "top",
+      "wrist"
+    ],
+    "camera_repeats": [
+      20,
+      1
+    ],
+    "camera_skips": [
+      19,
+      1
+    ],
+    "camera_reversals": [
+      0,
+      0
+    ]
+  },
+  "max_projected_backtrack": {
+    "close": 0.003344138358252313,
+    "release": 0.0004760646284086528
+  },
+  "landmarks": {
+    "start": 1625,
+    "pregrasp": 1685,
+    "closed": 1745,
+    "grasp": 1787,
+    "release_start": 1830,
+    "release": 1870,
+    "end": 1900
+  },
+  "video": {
+    "top": {
+      "path": "videos/observation.images.top/chunk-000/file-001.mp4",
+      "offset": 7119
+    },
+    "right": {
+      "path": "videos/observation.images.right/chunk-000/file-001.mp4",
+      "offset": 7119
+    }
+  },
+  "model": {
+    "pinocchio": "3.9.0",
+    "mesh_pairs": 295,
+    "fr3_sha256": "557f81469565bee42bab00f0e3720aa5e5e243869f3a45d6fe883f40b71e289a",
+    "hand_sha256": "0e0cd76b7808b46467498e0285516874b4c26a3e2378013c97a72fc5b2a37162"
+  },
+  "direction_frames": [
+    1625,
+    1695
+  ],
+  "approach_delta_m": [
+    -0.0030321301339015783,
+    0.0488766744519023,
+    -0.061608519265595185
+  ],
+  "angle_from_down_deg": 38.4800620276631,
+  "flange_z_at_pregrasp": [
+    0.16943847996674252,
+    0.39562127945121633,
+    -0.9026485499639061
+  ],
+  "height_change_to_hold_m": 0.12383165729751683,
+  "max_sample_gap_ms": 39.907614,
+  "max_joint_step_rad": 0.10441078618168831,
+  "review": "瓶身握持，顶视可见随手抬升、移到支撑面，腕部可见松开后撤手",
+  "palm_transform": null,
+  "bottle_diameter_m": null
+}

@@ -1,0 +1,89 @@
+{
+  "id": "l02_ep22",
+  "side": "left",
+  "category": "thin_bottle_top",
+  "object": "细高蓝瓶",
+  "original": null,
+  "dataset": 2,
+  "episode": 22,
+  "frames": 518,
+  "flags": {
+    "state": 0,
+    "action": 0,
+    "collision": 0
+  },
+  "offline_checks": "pass",
+  "review_reasons": [],
+  "simulation_verified": false,
+  "hardware_verified": false,
+  "hardware_enabled": false,
+  "timing": {
+    "max_state_skew_ms": 33.359209,
+    "camera_order": [
+      "top",
+      "wrist"
+    ],
+    "camera_repeats": [
+      19,
+      1
+    ],
+    "camera_skips": [
+      18,
+      1
+    ],
+    "camera_reversals": [
+      0,
+      0
+    ]
+  },
+  "max_projected_backtrack": {
+    "close": 0.004743926742067441,
+    "release": 0.010320948835700894
+  },
+  "landmarks": {
+    "start": 1118,
+    "pregrasp": 1168,
+    "closed": 1222,
+    "grasp": 1310,
+    "release_start": 1437,
+    "release": 1595,
+    "end": 1635
+  },
+  "video": {
+    "top": {
+      "path": "videos/observation.images.top/chunk-000/file-004.mp4",
+      "offset": 2630
+    },
+    "left": {
+      "path": "videos/observation.images.left/chunk-000/file-004.mp4",
+      "offset": 2630
+    }
+  },
+  "model": {
+    "pinocchio": "3.9.0",
+    "mesh_pairs": 295,
+    "fr3_sha256": "557f81469565bee42bab00f0e3720aa5e5e243869f3a45d6fe883f40b71e289a",
+    "hand_sha256": "61ef03636645c4d25a1e381b27c402598cd3878e1e79155877aa6cd732046ced"
+  },
+  "direction_frames": [
+    1118,
+    1178
+  ],
+  "approach_delta_m": [
+    0.004057746980543342,
+    -0.0029969585873925175,
+    -0.030524107105939835
+  ],
+  "angle_from_down_deg": 9.384060314622863,
+  "flange_z_at_pregrasp": [
+    0.37580195617583306,
+    -0.554983495177541,
+    -0.7421362474740996
+  ],
+  "height_change_to_hold_m": 0.16322231423087075,
+  "max_sample_gap_ms": 39.061466,
+  "max_joint_step_rad": 0.0830942690372467,
+  "review": "瓶身握持，顶视可见随手抬升、移到支撑面，腕部可见松开后撤手",
+  "palm_transform": null,
+  "bottle_diameter_m": null
+}
