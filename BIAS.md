@@ -4,6 +4,8 @@
 
 [三对现场画面和投影](hand_pose_library/grasp_templates/bias_review.jpg) · [相机参数、射线、拟合和逐帧结果](hand_pose_library/grasp_templates/bias_review.json) · [68 次原始反馈](hand_pose_library/grasp_templates/right_feedback.npz) · [历史几何复核](RIGHT_REVIEW.md)
 
+历史示教已另作逐帧验证。两段撤手实拍中，加入现场偏角后食中指间距均明显偏大。[迁移验证与配对照片](TRANSFER.md)
+
 ## 现场对照
 
 2026 年 12 月 30 日 09:30:25，顶视与右腕相机同时开流，连续记录同一次静态 Open 的三对画面。右手反馈共 68 组，关节错误码均为零，最大单关节读数跨度 0.01250 rad。只读取右手和相机，没有连接机械臂或下发手部指令。
