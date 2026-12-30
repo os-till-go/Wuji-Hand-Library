@@ -2,7 +2,7 @@
 
 **当前不能把现场的食指修正用于历史抓取。** 两段右手实录共 620 帧，逐帧比较 20 维反馈，没有一帧符合现场 Home 或 Open 的全部关节容差。四段左手实录不参与右手标定。所有示教仍禁用真机下发。
 
-[双视角实拍与投影](hand_pose_library/grasp_templates/right_review.jpg) · [角度、射线与误差](hand_pose_library/grasp_templates/right_review.json) · [安装复核](hand_pose_library/grasp_templates/mount_review.json) · [其他静态手形](STATIC.md)
+[双视角实拍与投影](hand_pose_library/grasp_templates/right_review.jpg) · [角度、射线与误差](hand_pose_library/grasp_templates/right_review.json) · [安装复核](hand_pose_library/grasp_templates/mount_review.json) · [现场多指偏角验证](BIAS.md) · [其他静态手形](STATIC.md)
 
 ## 哪些手形有实拍支持
 
