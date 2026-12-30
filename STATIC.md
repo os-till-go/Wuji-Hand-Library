@@ -2,7 +2,7 @@
 
 2026 年 12 月 29 日，三组右手实拍中，中指与无名指的指尖中心距均大于两套模型预测。无名指与小指的偏差方向相反。**改变法兰到掌心的刚性安装变换无法改变同一只手的两点距离。** 暂不采用关节补偿，不放宽角度或碰撞检查。
 
-[实拍取点](hand_pose_library/grasp_templates/spacing.jpg) · [原始关节读数、像素、射线与结果](hand_pose_library/grasp_templates/spacing.json) · [历史示教](TRAJECTORIES.md)
+[实拍取点](hand_pose_library/grasp_templates/spacing.jpg) · [原始关节读数、像素、射线与结果](hand_pose_library/grasp_templates/spacing.json) · [右手标定范围与安装复核](RIGHT_REVIEW.md) · [历史示教](TRAJECTORIES.md)
 
 ## 中指与无名指
 
