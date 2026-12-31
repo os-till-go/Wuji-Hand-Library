@@ -1,6 +1,6 @@
 # Wuji 实测手形库
 
-[连续抓取示教与校验结果](TRAJECTORIES.md) · [六段记录清单](hand_pose_library/grasp_templates/manifest.json) · [逐帧报告](hand_pose_library/grasp_templates/validation.csv)
+[连续抓取示教与校验结果](TRAJECTORIES.md) · [六段记录清单](hand_pose_library/grasp_templates/manifest.json) · [逐帧报告](hand_pose_library/grasp_templates/validation.csv) · [跨代离线核对](HAND2.md)
 
 连续示教数据包含左右手共 2,530 帧的真实轨迹、同侧臂状态、法兰位姿与配对视频。可按动作进度查回原始帧。所有模板均禁用真机下发。
 

@@ -1,21 +1,35 @@
 """Run with the ROS Python interpreter. Only local URDF and arrays are read."""
 import argparse
 from pathlib import Path
+import xml.etree.ElementTree as ET
 
 import numpy as np
 import pinocchio as pin
 
 
-def hand_model(path, side):
+def hand_model(path, side, *, named_joints=None):
+    """Legacy vectors require Gen1 order. New profiles bind q by URDF joint name."""
+    path = Path(path).resolve()
     model = pin.buildModelFromUrdf(str(path))
     names = [f"{side}_finger{f}_joint{j}" for f in range(1, 6) for j in range(1, 5)]
-    if list(model.names)[1:] != names:
-        raise ValueError("Wrong Wuji joint order")
-    xml = path.read_text().replace("package://wuji_hand_description/", f"{path.parents[1]}/")
-    xml = xml.replace("../meshes/", f"{path.parents[1]}/meshes/")
+    if named_joints is None:
+        if list(model.names)[1:] != names:
+            raise ValueError("Wrong Gen1 Wuji joint order")
+    elif model.nq != 20 or set(model.names[1:]) != set(named_joints):
+        raise ValueError("Wrong model joint names")
+    root = ET.parse(path).getroot()
+    package = path.parents[1]
+    for mesh in root.iter("mesh"):
+        name = mesh.attrib["filename"]
+        for prefix in ("package://wuji_hand_description/", f"package://{package.name}/", "../"):
+            if name.startswith(prefix):
+                mesh.set("filename", str(package / name[len(prefix):]))
+                break
+    xml = ET.tostring(root, encoding="unicode")
     meshes = pin.buildGeomFromUrdfString(model, xml, pin.GeometryType.COLLISION)
-    if meshes.ngeoms != 26:
-        raise ValueError("Expected palm, 20 links and 5 tips")
+    expected = len(root.findall("link/collision"))
+    if not expected or meshes.ngeoms != expected:
+        raise ValueError("Incomplete URDF collision geometry")
     # The URDF has intersecting hinge surfaces on directly connected links.
     # Check all pairs of non-adjacent rigid bodies, including palm vs distal links.
     for i, first in enumerate(meshes.geometryObjects):

@@ -1,4 +1,4 @@
-"""Wuji Hand URDF joint limits in radians, ordered by hand and finger."""
+"""Archived Gen1 limits only. For new models use candidates.PoseReview."""
 
 import numpy as np
 

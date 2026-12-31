@@ -17,5 +17,5 @@ rebuild = ["scipy", "pyarrow", "av", "pillow"]
 packages = ["hand_pose_library"]
 
 [tool.setuptools.package-data]
-hand_pose_library = ["poses/*.json", "previews/*.jpg", "*.html",
+hand_pose_library = ["gen1.json", "poses/*.json", "previews/*.jpg", "*.html",
     "grasp_templates/*.*", "grasp_templates/*/*.npy", "grasp_templates/*/*/*.*"]
